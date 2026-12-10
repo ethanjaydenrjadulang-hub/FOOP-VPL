@@ -42,10 +42,10 @@ Before this strand, I thought programming was mostly about memorizing code and t
 Now, programming for me is a process of solving problems logically. I've learned that making mistakes, debugging, and experimenting are all part of becoming a better programmer.
 
 ### The program I'm proudest of
-The program I'm proudest of is the School Coop Item program in the Classes and Objects. Classes were a completely new topic for me, and although I had a bit of a hard time learning it, I managed to complete it. It is a relatively new program that I made that showed just how much I improved in Java programming
+The School Coop Item program is the one I'm proudest of because it brought together many of the concepts I had learned throughout the course. Classes and objects were completely new to me, and although I struggled at first, I eventually understood how they worked. Completing the program showed me how much I had improved as a Java programmer.
 
 ### The program that almost made me give up
-The program that almost made me give up was the Grade Classificiation program in the Methods and Arrays. Although arrays seemed like an easy topic, for some reason I was just not able to figure out the syntax logic using arrays. I was stressed while I was finding what went wrong in the code. It got to a point that I was about to give up and just AI it, but I managed to find what was needed.
+The program that almost made me give up was the Grade Classificiation program in the Methods and Arrays. Although arrays seemed like an easy topic, for some reason I was just not able to figure out the syntax logic using arrays. I was stressed while I was finding what went wrong in the code. It got to a point where I wanted to give up because I couldn't figure out what was wrong with my code. After spending more time debugging and reviewing the logic, I finally found the problem. That experience taught me that patience is just as important as programming knowledge
 
 ---
 
@@ -82,8 +82,10 @@ The program that almost made me give up was the Grade Classificiation program in
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Yes. This course made me more confident about pursuing Computer Science. With my little experience in Python, I was more than satisfied with what I have experienced in choosing the Pre-CS strand. I learned to realize that programming wasn't always easy. Debugging errors sometimes took longer than writing the code itself, but every successful program made the effort worthwhile. I learned that programming isn't about being perfect the first time; it's about thinking logically, testing solutions, and continuously improving.
+Yes. This course made me more confident about pursuing Computer Science. Although I already had a little experience with Python before entering Pre-CS, learning Java gave me a much deeper understanding of programming concepts and confirmed that I made the right choice in taking this strand. I learned to realize that programming wasn't always easy. Debugging errors sometimes took longer than writing the code itself, but every successful program made the effort worthwhile. I learned that programming isn't about being perfect the first time; it's about thinking logically, testing solutions, and continuously improving.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
--As a beginner, you will make many mistakes while learning and sometimes have even more questions before you started. Don't be afraid of making mistakes. Almost every programmer spends time debugging, and that's completely normal.
--Practice. My fondness in learning Java led me to studying ahead of time and learn Java independently. Learning the fundamentals beforehand helped so much in the long run as I did not have a hard time keeping up with the lessons in class. Of course, you don't have to search for sample problems online. Even answering the VPL will get you through the basics. Coding is essentially the same with Math: you will never get good unless you keep on practicing.
+
+- As a beginner, you'll make plenty of mistakes, and sometimes you'll end up with even more questions than when you started. Don't let that discourage you. Every programmer spends time debugging. That's simply part of learning. 
+
+- Practice. My fondness in learning Java led me to studying ahead of time and learn Java independently. Learning the fundamentals beforehand helped so much in the long run as I did not have a hard time keeping up with the lessons in class. Of course, you don't have to search for sample problems online. Even answering the VPL will get you through the basics. Coding is essentially the same with Math: you will never get good unless you keep on practicing.
