@@ -51,31 +51,30 @@ The program that almost made me give up was the Grade Classificiation program in
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned the fundamentals of Java, including variables, data types, operators, formatted output, and user input.
+- **What was hard, and what helped:** Remembering Java syntax and understanding type casting were difficult at first. Programs like BMICheck, SamalDayTripBudget, and OrgShirtOrder helped me become more comfortable writing complete programs.
 - **My best program here:** [link to the file](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned how to use decision-making statements (if, if-else, switch) and repetition (for, while, do-while) to make programs smarter and more interactive.
+- **What was hard, and what helped:** Nested loops were confusing initially because it was difficult to visualize how multiple loops worked together. Activities like LibraryFineChecker, CanteenMealOrder, and PEWorkoutCenter helped me understand the flow of control.
 - **My best program here:** [link to the file](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (Grade Classificiation)
+- **What I learned:** I learned how methods make programs more organized and reusable, while arrays allow multiple pieces of related data to be stored efficiently.
+- **What was hard, and what helped:** Passing values between methods and working with array indexes took practice. The HandsOnActivity gave me a better understanding of how methods and arrays work together.
 - **My best program here:** [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned how to create classes, instantiate objects, use constructors, and apply encapsulation to organize programs.
+- **What was hard, and what helped:** It took time to understand the difference between a class and an object. Building programs like SchoolCoopItem helped me understand how objects represent real-world entities.
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned how inheritance allows one class to reuse another class's properties and methods, making programs more organized and reducing duplicate code.
+- **What was hard, and what helped:** Understanding when to use extends, super, and method overriding was challenging at first. Creating Book, Uniform, and CoopItem helped me see how inheritance is used in real applications.
 - **My best program here:** [link to the file](05-Inheritance)
 
 ---
@@ -83,10 +82,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+Yes. This course made me more confident about pursuing Computer Science. With my little experience in Python, I was more than satisfied with what I have experienced in choosing the Pre-CS strand. I learned to realize that programming wasn't always easy. Debugging errors sometimes took longer than writing the code itself, but every successful program made the effort worthwhile. I learned that programming isn't about being perfect the first time; it's about thinking logically, testing solutions, and continuously improving.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+-As a beginner, you will make many mistakes while learning and sometimes have even more questions before you started. Don't be afraid of making mistakes. Almost every programmer spends time debugging, and that's completely normal.
+-Practice. My fondness in learning Java led me to studying ahead of time and learn Java independently. Learning the fundamentals beforehand helped so much in the long run as I did not have a hard time keeping up with the lessons in class. Of course, you don't have to search for sample problems online. Even answering the VPL will get you through the basics. Coding is essentially the same with Math: you will never get good unless you keep on practicing.
