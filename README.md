@@ -1,6 +1,6 @@
 # Ethan Jayden R. Jadulang: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> Grade 12 Pre-CS learner exploring programming through Java and building problem-solving skills.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **Ethan**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Ethan**, a Grade 12 Pre-CS student who enjoys learning new technology and challenging myself to solve problems through programming. I plan to pursue Computer Science in college, and I hope to continue improving my logical thinking, programming skills, and creativity in developing software.
 
 ---
 
@@ -38,14 +38,14 @@ Hi! I'm **Ethan**. In two or three sentences, tell the reader who you are and wh
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was mostly about memorizing code and that only naturally talented people could do it.
+Now, programming for me is a process of solving problems logically. I've learned that making mistakes, debugging, and experimenting are all part of becoming a better programmer.
 
 ### The program I'm proudest of
-...
+The program I'm proudest of is the School Coop Item program in the Classes and Objects. Classes were a completely new topic for me, and although I had a bit of a hard time learning it, I managed to complete it. It is a relatively new program that I made that showed just how much I improved in Java programming
 
 ### The program that almost made me give up
-...
+The program that almost made me give up was the Grade Classificiation program in the Methods and Arrays. Although arrays seemed like an easy topic, for some reason I was just not able to figure out the syntax logic using arrays. I was stressed while I was finding what went wrong in the code. It got to a point that I was about to give up and just AI it, but I managed to find what was needed.
 
 ---
 
@@ -65,7 +65,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What was hard, and what helped:** (Grade Classificiation)
 - **My best program here:** [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
