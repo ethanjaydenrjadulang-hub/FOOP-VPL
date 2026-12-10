@@ -1,4 +1,4 @@
-public class FixTheJeepney {
+public class Jadulang {
     public static void main(String[] args) {
         String route = "Matina - Roxas";
         int minimumFare = 13;
