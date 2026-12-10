@@ -1,4 +1,4 @@
-class OperatorsAndTypeCasting {
+class Jadulang {
     public static void main(String [] args) {
         int totalSeconds = 4000;
         int seconds = totalSeconds % 60;
