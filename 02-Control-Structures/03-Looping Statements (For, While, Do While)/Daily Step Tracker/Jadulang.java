@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class DailyStepTracker {
+public class Jadulang {
     public static void main(String[]args) {
         Scanner sc = new Scanner (System.in);
         
