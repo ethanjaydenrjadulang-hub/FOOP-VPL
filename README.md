@@ -65,17 +65,17 @@ The program that almost made me give up was the Grade Classificiation program in
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how methods make programs more organized and reusable, while arrays allow multiple pieces of related data to be stored efficiently.
 - **What was hard, and what helped:** Working with arrays and passing values between methods was the most challenging topic for me. Completing **Grade Classification** helped me understand array indexing and method calls much better.
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [Grade Classificiation](https://github.com/ethanjaydenrjadulang-hub/foop-portfolio/blob/main/03-Methods-and-Arrays/%20Grade%20Classificiation/Jadulang.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes, instantiate objects, use constructors, and apply encapsulation to organize programs.
 - **What was hard, and what helped:** Understanding the relationship between classes and objects was confusing at first. Developing **School Coop Item** helped me see how object-oriented programming represents real-world entities.
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item](https://github.com/ethanjaydenrjadulang-hub/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how inheritance allows one class to reuse another class's properties and methods, making programs more organized and reducing duplicate code.
 - **What was hard, and what helped:** Understanding when to use extends, super, and method overriding was challenging at first. Creating **School Coop Item(Inheritance)** helped me see how inheritance is used in real applications.
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [School Coop Item (Inheritance)](https://github.com/ethanjaydenrjadulang-hub/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
