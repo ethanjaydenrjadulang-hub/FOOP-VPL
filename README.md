@@ -55,7 +55,7 @@ The program that almost made me give up was the Grade Classificiation program in
 ### Topic 1: Java Basics
 - **What I learned:** I learned the fundamentals of Java, including variables, data types, operators, formatted output, and user input.
 - **What was hard, and what helped:** Remembering Java syntax and understanding type casting were difficult at first. Programs like BMICheck, SamalDayTripBudget, and OrgShirtOrder helped me become more comfortable writing complete programs.
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [link to the file][Samal Day Trip Budget (Hard)](https://github.com/ethanjaydenrjadulang-hub/foop-portfolio/blob/main/01-Java-Basics/%20Samal%20Day%20Trip%20Budget%20(Hard)/Jadulang.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to use decision-making statements (if, if-else, switch) and repetition (for, while, do-while) to make programs smarter and more interactive.
