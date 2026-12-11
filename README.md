@@ -54,27 +54,27 @@ The program that almost made me give up was the Grade Classificiation program in
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned the fundamentals of Java, including variables, data types, operators, formatted output, and user input.
-- **What was hard, and what helped:** Remembering Java syntax and understanding type casting were difficult at first. Programs like BMICheck, SamalDayTripBudget, and OrgShirtOrder helped me become more comfortable writing complete programs.
+- **What was hard, and what helped:** Remembering Java syntax and understanding type casting were difficult at first. The **Samal Day Trip Budget (Hard)** program helped me become more comfortable writing complete programs.
 - **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/ethanjaydenrjadulang-hub/foop-portfolio/blob/main/01-Java-Basics/%20Samal%20Day%20Trip%20Budget%20(Hard)/Jadulang.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to use decision-making statements (if, if-else, switch) and repetition (for, while, do-while) to make programs smarter and more interactive.
-- **What was hard, and what helped:** Nested loops were confusing initially because it was difficult to visualize how multiple loops worked together. Activities like LibraryFineChecker, CanteenMealOrder, and PEWorkoutCenter helped me understand the flow of control.
+- **What was hard, and what helped:** Understanding nested loops and choosing the right control structure took some practice. Completing **Library Fine Checker** helped me better understand program flow and conditional logic.
 - **My best program here:** [Report Card Checker](https://github.com/ethanjaydenrjadulang-hub/foop-portfolio/blob/main/02-Control-Structures/02-Control%20Structures%20Proper%20(If-Else%2C%20If-ElseIf-Else%2C%20Switch)/Report%20Card%20Checker/Jadulang.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how methods make programs more organized and reusable, while arrays allow multiple pieces of related data to be stored efficiently.
-- **What was hard, and what helped:** Passing values between methods and working with array indexes took practice. The HandsOnActivity gave me a better understanding of how methods and arrays work together.
+- **What was hard, and what helped:** Working with arrays and passing values between methods was the most challenging topic for me. Completing **Grade Classification** helped me understand array indexing and method calls much better.
 - **My best program here:** [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes, instantiate objects, use constructors, and apply encapsulation to organize programs.
-- **What was hard, and what helped:** It took time to understand the difference between a class and an object. Building programs like SchoolCoopItem helped me understand how objects represent real-world entities.
+- **What was hard, and what helped:** Understanding the relationship between classes and objects was confusing at first. Developing **School Coop Item** helped me see how object-oriented programming represents real-world entities.
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how inheritance allows one class to reuse another class's properties and methods, making programs more organized and reducing duplicate code.
-- **What was hard, and what helped:** Understanding when to use extends, super, and method overriding was challenging at first. Creating Book, Uniform, and CoopItem helped me see how inheritance is used in real applications.
+- **What was hard, and what helped:** Understanding when to use extends, super, and method overriding was challenging at first. Creating **School Coop Item(Inheritance)** helped me see how inheritance is used in real applications.
 - **My best program here:** [link to the file](05-Inheritance)
 
 ---
